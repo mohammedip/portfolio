@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammed Reida | Full-stack and AI developer</title>
+<meta name="description" content="Portfolio of Mohammed Reida, full-stack and AI developer in Morocco: RAG assistants, computer vision, data pipelines and web applications.">
+<meta property="og:title" content="Mohammed Reida, full-stack and AI developer">
+<meta property="og:description" content="RAG assistants, computer vision, data pipelines and web applications.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141b2d'/%3E%3Cpath d='M7 23V9l9 9 9-9v14' fill='none' stroke='%23ff7a59' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#141b2d;--navy2:#1f2940;--sky:#9eb9cc;--coral:#ff7a59;--paper:#fff;--soft:#4b556b;--line:#d5dce4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--navy);font:17px/1.55 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-stretch:112%;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,4.7vw,60px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:22px;font-weight:700}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,20px)}
+.dark{background:var(--navy);color:#fff}
+.nb{white-space:nowrap}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:12px;z-index:9;background:#fff;padding:10px 16px}
+
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:0 max(5vw,20px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header a{display:inline-flex;align-items:center;min-height:56px;text-decoration:none}
+header nav{display:flex;gap:clamp(14px,2.4vw,32px);font-size:16px}
+header nav a:hover{color:var(--coral)}
+.name{font-weight:700}
+
+.hero{background:linear-gradient(#9eb9cc,#94b0be 50%,#87a2b3);padding:0 max(5vw,20px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;min-height:min(640px,calc(100vh - 56px))}
+.hero .copy{padding-block:48px;position:relative;z-index:1}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:33em;margin-top:22px}
+.hero img{display:block;align-self:end;width:112%;height:auto;max-width:none;margin-right:-12%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 22%,#000 82%,transparent)}
+.now{display:inline-block;background:var(--navy);color:#fff;padding:8px 14px;border-radius:4px;margin-bottom:22px;font-size:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid var(--navy)}
+.btn.main{background:var(--coral);border-color:var(--coral)}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.lead{max-width:42em;margin-top:16px;color:var(--soft)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);padding-block:44px;border-top:2px solid var(--navy)}
+.case:first-of-type{margin-top:44px}
+.case h3{font-size:clamp(25px,2.4vw,32px)}
+.case p{margin-top:14px}
+.tech{color:var(--soft);font-size:16px}
+.link{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700}
+.link:hover{color:#b83a1b}
+.flow{background:var(--sky);padding:clamp(18px,2.4vw,30px);align-self:start}
+.flow li{position:relative;background:#fff;padding:13px 18px;border-radius:4px}
+.flow li+li{margin-top:22px}
+.flow li+li::before{content:"";position:absolute;left:28px;top:-22px;width:3px;height:22px;background:var(--navy)}
+.flow li:last-child{background:var(--navy);color:#fff}
+.flow b{display:block}
+.flow span{font-size:16px;opacity:.85}
+
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px 48px;margin-top:40px}
+.more li{border-top:2px solid var(--sky);padding-top:18px}
+.more p{margin-top:10px}
+.dark .tech,.dark .lead{color:#b9c7d6}
+.dark .link:hover{color:var(--coral)}
+
+.jobs{margin-top:40px}
+.jobs li{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px;padding-block:28px;border-top:1px solid var(--line)}
+.jobs time,.jobs .when{font-weight:700}
+.jobs .when small{display:block;font-size:16px;font-weight:400;color:var(--soft)}
+.jobs p{margin-top:8px;max-width:44em}
+.live{background:var(--coral);padding:2px 10px;border-radius:4px}
+
+.skills{background:var(--sky)}
+.skills dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 48px;margin-top:40px}
+.skills dt{font-weight:700;font-size:20px;border-top:2px solid var(--navy);padding-top:14px}
+.skills dd{margin-top:6px}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px 72px}
+.two li{padding-block:18px;border-top:1px solid var(--line)}
+.two ul{margin-top:28px}
+.two span{display:block;color:var(--soft)}
+
+.mail{display:inline-block;margin-top:24px;font-size:clamp(20px,4.2vw,46px);font-weight:700;color:var(--coral);overflow-wrap:anywhere}
+.out{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:28px}
+.out a{min-height:44px;display:inline-flex;align-items:center}
+
+@media(max-width:760px){
+ .hero .wrap,.case{grid-template-columns:minmax(0,1fr)}
+ .hero .copy{padding-block:36px 0}
+ .hero img{width:min(100%,400px);margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(transparent,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(transparent,#000 14%);mask-composite:intersect}
+ .btn{padding:0 16px}
+ .jobs li{grid-template-columns:minmax(0,1fr)}
+ header .name{display:none}
+ header nav{width:100%;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{position:static}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="name" href="#top">Mohammed Reida</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+  <div class="copy">
+    <span class="now">Now: full-stack developer intern at Groupe Enosis</span>
+    <h1>Mohammed Reida, <span class="nb">full-stack</span> and <span class="nb">AI developer</span></h1>
+    <p>I build web applications with Django, Laravel and React, and the AI behind them: document assistants, computer vision and prediction pipelines. Based in Morocco.</p>
+    <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/mohammedip">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mohammed-reida/">LinkedIn</a></div>
+  </div>
+  <img src="portrait.jpg" width="1080" height="1080" alt="Portrait of Mohammed Reida, smiling, in glasses and a navy blazer">
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects, from model to interface</h2>
+  <p class="lead">Three AI systems, each shown with the path the data takes through it.</p>
+
+  <article class="case">
+    <div>
+      <h3>CliniQ, a clinical document assistant</h3>
+      <p>Answers medical questions using only the supplied documents, in the language of the question. When the answer isn't in the documents, it is instructed to say so.</p>
+      <p>The language models run locally through Ollama. Answers can be scored for relevance and faithfulness, and queries are tracked in MLflow.</p>
+      <p class="tech">FastAPI, LangChain, ChromaDB, Ollama, PostgreSQL, DeepEval, MLflow, Prometheus, Grafana, Docker</p>
+      <a class="link" href="https://github.com/mohammedip/CliniQ-">CliniQ on GitHub</a>
+    </div>
+    <ol class="flow">
+      <li><b>Question</b><span>Expanded into several search queries</span></li>
+      <li><b>Retrieval</b><span>Similarity search over the indexed documents</span></li>
+      <li><b>Reranking</b><span>A small model scores each passage from 0 to 10</span></li>
+      <li><b>Answer</b><span>Written from the best passages only</span></li>
+    </ol>
+  </article>
+
+  <article class="case">
+    <div>
+      <h3>ClimaRisk, flood and fire risk monitoring</h3>
+      <p>Tracks geographic zones, collects their weather and estimates flood and fire risk on a schedule. A React dashboard shows predictions and alerts, with a chat assistant alongside.</p>
+      <p class="tech">FastAPI, React, XGBoost, Airflow, PostgreSQL, LangChain, MLflow, Prometheus, Grafana, GitHub Actions</p>
+      <a class="link" href="https://github.com/mohammedip/ClimaRisk">ClimaRisk on GitHub</a>
+    </div>
+    <ol class="flow">
+      <li><b>Active zones</b><span>Airflow starts a run several times a day</span></li>
+      <li><b>Weather</b><span>Current conditions fetched for each zone</span></li>
+      <li><b>Prediction</b><span>Flood and fire risk calculated per zone</span></li>
+      <li><b>Dashboard</b><span>Risk levels, alerts and chat</span></li>
+    </ol>
+  </article>
+
+  <article class="case">
+    <div>
+      <h3>SVIB, produce recognition for smart scales</h3>
+      <p>Recognises produce live from a browser camera, including a phone on the same network, and can also classify its freshness.</p>
+      <p class="tech">YOLO, DINO, PyTorch, OpenCV, FastAPI, WebSocket, React, TypeScript, Docker</p>
+      <a class="link" href="https://github.com/mohammedip/SYST-ME-DE-V-RIFICATION-INTELLIGENTE-DES-BALANCES">SVIB on GitHub</a>
+    </div>
+    <ol class="flow">
+      <li><b>Camera</b><span>Frames streamed from the browser</span></li>
+      <li><b>Detection</b><span>YOLO finds and names the produce</span></li>
+      <li><b>Freshness</b><span>Optional DINO classifier on each crop</span></li>
+      <li><b>Result</b><span>Shown live in the interface</span></li>
+    </ol>
+  </article>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2>More work</h2>
+  <ul class="more">
+    <li><h3>B2B ordering platform</h3><p>Web and mobile apps covering the product catalogue, pricing rules, orders, CSV import and export, and real-time notifications. Confidential project, so there is no public code.</p><p class="tech">Django, PostgreSQL, React, Flutter, Docker</p></li>
+    <li><h3>Cancer and tumour detection</h3><p>One Streamlit app combining brain tumour detection with leukaemia classification.</p><p class="tech">PyTorch, GoogLeNet, YOLOv8, OpenCV</p><a class="link" href="https://github.com/mohammedip/MultiModal-Cancer-Detection">Cancer detection on GitHub</a></li>
+    <li><h3>HR management system</h3><p>Employees, departments, training, leave and an organisation chart, with role-based permissions.</p><p class="tech">Laravel 11, Livewire, MySQL, Tailwind CSS</p><a class="link" href="https://github.com/mohammedip/HRMS">HRMS on GitHub</a></li>
+    <li><h3>Late delivery prediction</h3><p>Predicts which orders risk arriving late, on demand or from a live stream.</p><p class="tech">Spark MLlib, Spark Streaming, FastAPI, Airflow</p><a class="link" href="https://github.com/mohammedip/Syst-me-Pr-dictif-Intelligent-de-Gestion-Logistique">Late delivery on GitHub</a></li>
+    <li><h3>WikiSmart Edu</h3><p>Turns Wikipedia articles into summaries, translations and quizzes, with PDF export.</p><p class="tech">FastAPI, Gemini, Groq, PostgreSQL, Streamlit</p><a class="link" href="https://github.com/mohammedip/WikiSmart-Edu">WikiSmart on GitHub</a></li>
+    <li><h3>AeroStream Analytics</h3><p>A scheduled pipeline that classifies the sentiment of airline tweets and stores the results.</p><p class="tech">Transformers, Airflow, PostgreSQL, Streamlit</p><a class="link" href="https://github.com/mohammedip/AeroStream-Analytics">AeroStream on GitHub</a></li>
+  </ul>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li><div class="when"><span class="live">Present</span></div><div><h3>Full-stack developer intern, Groupe Enosis</h3><p>Full-stack development on the group's internal web applications.</p></div></li>
+    <li><div class="when">Apr to Nov 2026<small>Casablanca</small></div><div><h3>Artificial intelligence intern, Aleph Capital</h3><p>Built an industrial vision system on YOLOv8 that verifies weighings by cross-checking products, packaging and reference data.</p><p>Built a QR code traceability system that follows crates through the whole operating cycle, with business rule checks, user roles and automatic alerts.</p></div></li>
+    <li><div class="when">Sep to Dec 2025</div><div><h3>Freelance full-stack developer, Sukly</h3><p>Developed e-commerce features in Laravel, including category and shop management and the admin interface.</p></div></li>
+    <li><div class="when">Jun to Aug 2025<small>Marrakech</small></div><div><h3>Full-stack development intern, Greativa Consulting Group</h3><p>Added advanced filters, an interactive calendar and product booking to the FoodEShow networking platform.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Full-stack development</dt><dd>Python (Django, FastAPI), PHP (Laravel), JavaScript, React, REST APIs, Tailwind CSS, Bootstrap</dd></div>
+    <div><dt>Agentic AI</dt><dd>LangChain, LangGraph, LlamaIndex, RAG, tool calling, multi-agent systems, prompt engineering, LLMOps</dd></div>
+    <div><dt>Machine and deep learning</dt><dd>PyTorch, TensorFlow, Scikit-learn, Spark MLlib, MLflow, transfer learning</dd></div>
+    <div><dt>Language processing</dt><dd>Transformers, SpaCy, NLTK, entity recognition, embeddings</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, ChromaDB, Apache Spark, Apache Airflow, ETL pipelines, Selenium</dd></div>
+    <div><dt>Cloud and tools</dt><dd>Microsoft Azure, Docker, CI/CD, Prometheus, Grafana, Git, Jira, UML</dd></div>
+  </dl>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div><h2>Education</h2><ul>
+    <li><b>Full-stack and AI developer</b><span>YouCode, UM6P, Safi. Sep 2024 to Apr 2026</span></li>
+    <li><b>Professional bachelor's degree in cybersecurity and IP engineering</b><span>SUPRIM/CIGMA, Casablanca. Oct 2023 to Sep 2024</span></li>
+  </ul></div>
+  <div><h2>Certification and languages</h2><ul>
+    <li><b>Microsoft Certified: Azure AI Fundamentals (AI-900)</b><span>June 2026. <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/mohammedreida-5304/79FE66FCAF4EE4B5?sharingId=5021C4E4FCB9781">View the credential</a></span></li>
+    <li><b>Arabic, French and English</b><span>Arabic is my native language. French and English at professional level (B2).</span></li>
+  </ul></div>
+</div></section>
+</main>
+
+<footer class="band dark" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <a class="mail" href="mailto:reidamohammed@gmail.com">reidamohammed@gmail.com</a>
+  <div class="out"><a href="https://www.linkedin.com/in/mohammed-reida/">LinkedIn</a><a href="https://github.com/mohammedip">GitHub</a><a href="#top">Back to top</a></div>
+</div></footer>
+</body>
+</html>
