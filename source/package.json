@@ -1,0 +1,1 @@
+{"name":"portfolio","private":true,"type":"module","scripts":{"build":"esbuild src/app.js --bundle --minify --format=iife --loader:.json=json --outfile=../app.js"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"0.24.0"}}
