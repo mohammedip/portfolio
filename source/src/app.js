@@ -142,6 +142,7 @@ function build () {
     g.computeBoundingBox()
     const b = g.boundingBox, w = b.max.x - b.min.x, h = b.max.y - b.min.y
     g.translate(-b.min.x - w / 2, -b.min.y - h / 2, -.25)
+    if (ch === 'A') x -= .24 // kerning: the slanted A leaves a visual hole after the D
     const m = new THREE.Mesh(g, lit ? [hot, hotSide] : [white, side])
     m.userData = { x: x + w / 2, lit }
     x += w + .2
